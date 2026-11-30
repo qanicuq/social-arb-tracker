@@ -1,27 +1,27 @@
-# Social arb report - 2026-11-29
+# Social arb report - 2026-11-30
 
 ## Attention spikes (1)
 
-### ELF - e.l.f. Cosmetics: 2.96x attention, stock +0.0% (30d)
+### ELF - e.l.f. Cosmetics: 2.32x attention, stock +0.0% (30d)
 
 ## All tracked
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| ELF | 49 days ago | 609 | 206 | 2.96x | +0.0% |
-| BROS | 49 days ago | 368 | 359 | 1.03x | -17.5% |
-| DECK | 49 days ago | 564 | 568 | 0.99x | +5.1% |
-| CELH | 49 days ago | 260 | 300 | 0.87x | +7.3% |
-| DUOL | 49 days ago | 608 | 745 | 0.82x | +13.9% |
-| SG | 49 days ago | 96 | 129 | 0.75x | -0.2% |
-| HIMS | 49 days ago | 113 | 160 | 0.71x | -49.4% |
-| ONON | 49 days ago | 676 | 1,059 | 0.64x | -3.1% |
-| BE | 49 days ago | 213 | 382 | 0.56x | -26.7% |
-| CAVA | 49 days ago | 50 | 424 | 0.12x | -5.9% |
+| ELF | 50 days ago | 510 | 220 | 2.32x | +0.0% |
+| DECK | 50 days ago | 581 | 565 | 1.03x | +5.1% |
+| BROS | 50 days ago | 370 | 358 | 1.03x | -17.5% |
+| CELH | 50 days ago | 284 | 299 | 0.95x | +7.3% |
+| SG | 50 days ago | 117 | 130 | 0.9x | -0.2% |
+| DUOL | 50 days ago | 609 | 741 | 0.82x | +13.9% |
+| HIMS | 50 days ago | 114 | 159 | 0.71x | -49.4% |
+| ONON | 50 days ago | 688 | 1,035 | 0.66x | -3.1% |
+| BE | 50 days ago | 214 | 381 | 0.56x | -26.7% |
+| CAVA | 50 days ago | 55 | 424 | 0.13x | -5.9% |
 
-## Latest Grok scout (2026-11-29)
+## Latest Grok scout (2026-11-30)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-11-29.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-11-30.md
 
 
 ## Scoreboard: did the signals beat SPY?
