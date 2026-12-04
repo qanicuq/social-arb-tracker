@@ -1,27 +1,27 @@
-# Social arb report - 2026-12-03
+# Social arb report - 2026-12-04
 
 ## Attention spikes (1)
 
-### BE - Bloom Energy: 1.84x attention, stock +15.2% (30d)
+### BE - Bloom Energy: 1.99x attention, stock +13.4% (30d)
 
 ## All tracked
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| BE | 53 days ago | 623 | 339 | 1.84x | +15.2% |
-| ELF | 53 days ago | 298 | 248 | 1.2x | +8.6% |
-| SG | 53 days ago | 139 | 127 | 1.1x | +19.7% |
-| DECK | 53 days ago | 576 | 559 | 1.03x | -10.3% |
-| BROS | 53 days ago | 344 | 357 | 0.96x | -18.4% |
-| CELH | 53 days ago | 282 | 297 | 0.95x | +5.3% |
-| DUOL | 53 days ago | 617 | 732 | 0.84x | -8.5% |
-| HIMS | 53 days ago | 115 | 157 | 0.73x | -43.7% |
-| ONON | 53 days ago | 682 | 994 | 0.69x | -20.7% |
-| CAVA | 53 days ago | 62 | 191 | 0.32x | -1.7% |
+| BE | 54 days ago | 668 | 337 | 1.99x | +13.4% |
+| SG | 54 days ago | 139 | 126 | 1.1x | +15.8% |
+| ELF | 54 days ago | 266 | 252 | 1.06x | +10.2% |
+| CELH | 54 days ago | 311 | 295 | 1.05x | +9.2% |
+| DECK | 54 days ago | 571 | 555 | 1.03x | -9.1% |
+| BROS | 54 days ago | 333 | 357 | 0.93x | -17.2% |
+| DUOL | 54 days ago | 625 | 729 | 0.86x | -3.3% |
+| HIMS | 54 days ago | 120 | 156 | 0.77x | -42.3% |
+| ONON | 54 days ago | 663 | 978 | 0.68x | -18.5% |
+| CAVA | 54 days ago | 64 | 122 | 0.53x | -0.0% |
 
-## Latest Grok scout (2026-12-03)
+## Latest Grok scout (2026-12-04)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-03.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-04.md
 
 
 ## Scoreboard: did the signals beat SPY?
