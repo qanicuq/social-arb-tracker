@@ -2,22 +2,22 @@
 
 ## Attention spikes (1)
 
-### BE - Bloom Energy: 2.07x attention, stock +12.7% (30d)
+### BE - Bloom Energy: 2.07x attention, stock -2.7% (30d)
 
 ## All tracked
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| BE | 58 days ago | 695 | 335 | 2.07x | +12.7% |
-| CELH | 58 days ago | 300 | 294 | 1.02x | +11.0% |
-| BROS | 58 days ago | 334 | 356 | 0.94x | +6.0% |
-| ELF | 58 days ago | 234 | 259 | 0.91x | +3.1% |
-| DUOL | 58 days ago | 647 | 721 | 0.9x | +1.6% |
-| SG | 58 days ago | 105 | 129 | 0.81x | +11.5% |
-| DECK | 58 days ago | 435 | 541 | 0.8x | -12.4% |
-| HIMS | 58 days ago | 117 | 152 | 0.77x | -44.3% |
+| BE | 58 days ago | 695 | 335 | 2.07x | -2.7% |
+| CELH | 58 days ago | 300 | 294 | 1.02x | +5.8% |
+| BROS | 58 days ago | 334 | 356 | 0.94x | +2.2% |
+| ELF | 58 days ago | 234 | 259 | 0.91x | +3.2% |
+| DUOL | 58 days ago | 647 | 721 | 0.9x | +7.4% |
+| SG | 58 days ago | 105 | 129 | 0.81x | +1.0% |
+| DECK | 58 days ago | 435 | 541 | 0.8x | -16.2% |
+| HIMS | 58 days ago | 117 | 152 | 0.77x | -37.9% |
 | ONON | 58 days ago | 593 | 895 | 0.66x | -17.6% |
-| CAVA | 58 days ago | 31 | 77 | 0.4x | +3.2% |
+| CAVA | 58 days ago | 31 | 77 | 0.4x | -1.6% |
 
 ## Latest Grok scout (2026-12-08)
 
