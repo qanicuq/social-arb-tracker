@@ -6,20 +6,20 @@ No attention spikes today.
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| BE | 60 days ago | 444 | 366 | 1.21x | +4.4% |
-| CELH | 60 days ago | 304 | 293 | 1.04x | +9.8% |
-| BROS | 60 days ago | 342 | 354 | 0.96x | +1.0% |
-| DUOL | 60 days ago | 654 | 720 | 0.91x | +6.8% |
-| ELF | 60 days ago | 224 | 260 | 0.86x | +3.5% |
-| HIMS | 60 days ago | 126 | 152 | 0.83x | -25.8% |
-| DECK | 60 days ago | 428 | 538 | 0.8x | -12.7% |
-| SG | 60 days ago | 101 | 130 | 0.78x | +0.6% |
-| ONON | 60 days ago | 598 | 882 | 0.68x | -10.1% |
-| CAVA | 60 days ago | 27 | 72 | 0.37x | +2.8% |
+| CELH | 60 days ago | 297 | 293 | 1.01x | +9.8% |
+| BROS | 60 days ago | 339 | 353 | 0.96x | +1.0% |
+| DUOL | 60 days ago | 642 | 720 | 0.89x | +6.8% |
+| BE | 60 days ago | 333 | 379 | 0.88x | +4.4% |
+| ELF | 60 days ago | 225 | 260 | 0.87x | +3.5% |
+| HIMS | 60 days ago | 130 | 151 | 0.86x | -25.8% |
+| DECK | 60 days ago | 430 | 534 | 0.8x | -12.7% |
+| SG | 60 days ago | 100 | 129 | 0.78x | +0.6% |
+| ONON | 60 days ago | 608 | 870 | 0.7x | -10.1% |
+| CAVA | 60 days ago | 26 | 67 | 0.39x | +2.8% |
 
-## Latest Grok scout (2026-12-09)
+## Latest Grok scout (2026-12-10)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-09.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-10.md
 
 
 ## Scoreboard: did the signals beat SPY?
