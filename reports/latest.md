@@ -1,4 +1,4 @@
-# Social arb report - 2026-12-10
+# Social arb report - 2026-12-11
 
 No attention spikes today.
 
@@ -6,16 +6,16 @@ No attention spikes today.
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| CELH | 60 days ago | 297 | 293 | 1.01x | +9.8% |
-| BROS | 60 days ago | 339 | 353 | 0.96x | +1.0% |
-| DUOL | 60 days ago | 642 | 720 | 0.89x | +6.8% |
-| BE | 60 days ago | 333 | 379 | 0.88x | +4.4% |
-| ELF | 60 days ago | 225 | 260 | 0.87x | +3.5% |
-| HIMS | 60 days ago | 130 | 151 | 0.86x | -25.8% |
-| DECK | 60 days ago | 430 | 534 | 0.8x | -12.7% |
-| SG | 60 days ago | 100 | 129 | 0.78x | +0.6% |
-| ONON | 60 days ago | 608 | 870 | 0.7x | -10.1% |
-| CAVA | 60 days ago | 26 | 67 | 0.39x | +2.8% |
+| CELH | 61 days ago | 288 | 294 | 0.98x | +5.4% |
+| BROS | 61 days ago | 339 | 351 | 0.97x | -5.4% |
+| DUOL | 61 days ago | 639 | 719 | 0.89x | -4.0% |
+| HIMS | 61 days ago | 132 | 150 | 0.88x | -36.0% |
+| ELF | 61 days ago | 220 | 260 | 0.85x | -3.9% |
+| DECK | 61 days ago | 423 | 532 | 0.8x | -15.6% |
+| SG | 61 days ago | 102 | 129 | 0.8x | +0.0% |
+| BE | 61 days ago | 291 | 382 | 0.76x | -13.9% |
+| ONON | 61 days ago | 653 | 860 | 0.76x | -14.8% |
+| CAVA | 61 days ago | 23 | 61 | 0.38x | +0.5% |
 
 ## Latest Grok scout (2026-12-10)
 
