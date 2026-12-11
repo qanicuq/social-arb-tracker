@@ -1,7 +1,7 @@
 name: daily-scan
 on:
-  schedule:
-    - cron: "47 12 * * *"   # ~8:47am ET daily
+  # Started by cron-job.org job "Social Arb daily scan (8:47 AM NY)", daily 8:47 AM New York time (Dec 11 2026),
+  # not GitHub's own scheduler, which was starting runs hours late or skipping them.
   workflow_dispatch:
   push:
     paths: ["grok/scout/*.md", ".github/tracker-request"]   # run as soon as Grok saves a scout
