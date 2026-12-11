@@ -17,9 +17,9 @@ No attention spikes today.
 | ONON | 61 days ago | 653 | 860 | 0.76x | -14.8% |
 | CAVA | 61 days ago | 23 | 61 | 0.38x | +0.5% |
 
-## Latest Grok scout (2026-12-10)
+## Latest Grok scout (2026-12-11)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-10.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-11.md
 
 
 ## Scoreboard: did the signals beat SPY?
