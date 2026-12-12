@@ -19,6 +19,7 @@ jobs:
       - run: python tracker.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
       - name: Commit report
         run: |
           git config user.name "github-actions"

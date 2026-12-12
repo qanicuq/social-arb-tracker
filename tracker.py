@@ -41,11 +41,37 @@ def spike_stats(views):
     return recent_avg, base_avg, ratio
 
 
+def fmp_closes(ticker, days):
+    """[(date, close)] oldest first for about `days` calendar days from FMP (split-adjusted, like Yahoo's chart),
+    or None when there is no FMP_API_KEY, FMP fails, or its newest day is over a week old (Dec 2026: FMP first,
+    Yahoo only as the backup). The key goes in a header, never the URL."""
+    key = os.getenv("FMP_API_KEY")
+    if not key:
+        return None
+    start = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    try:
+        r = requests.get("https://financialmodelingprep.com/stable/historical-price-eod/full",
+                         params={"symbol": ticker, "from": start}, headers={"apikey": key}, timeout=30)
+        r.raise_for_status()
+        rows = sorted((dt.date.fromisoformat(str(x["date"])[:10]), float(x["close"]))
+                      for x in r.json() if x.get("close"))
+    except Exception as e:
+        print(f"FMP failed for {ticker} ({type(e).__name__}); using Yahoo")
+        return None
+    if not rows or (dt.date.today() - rows[-1][0]).days > 7:
+        return None
+    return rows
+
+
 def price_change(ticker, days=30):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?range=3mo&interval=1d"
-    r = requests.get(url, headers=UA, timeout=30)
-    r.raise_for_status()
-    closes = [c for c in r.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"] if c]
+    fmp = fmp_closes(ticker, 92)
+    if fmp:
+        closes = [c for _, c in fmp]
+    else:
+        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?range=3mo&interval=1d"
+        r = requests.get(url, headers=UA, timeout=30)
+        r.raise_for_status()
+        closes = [c for c in r.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"] if c]
     past = closes[-min(days // 7 * 5 + 1, len(closes))]  # ~trading days in `days`
     return (closes[-1] / past - 1) * 100
 
@@ -60,6 +86,8 @@ _daily = {}
 def daily_closes(ticker):
     """[(date, close)] for about two years, oldest first; cached per run."""
     if ticker not in _daily:
+        _daily[ticker] = fmp_closes(ticker, 731)
+    if not _daily[ticker]:
         url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?range=2y&interval=1d"
         r = requests.get(url, headers=UA, timeout=30)
         r.raise_for_status()
