@@ -17,9 +17,9 @@ No attention spikes today.
 | BE | 69 days ago | 207 | 387 | 0.54x | +26.6% (already moved) |
 | CAVA | 69 days ago | 22 | 45 | 0.5x | +10.2% |
 
-## Latest Grok scout (2026-12-18)
+## Latest Grok scout (2026-12-19)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-18.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-19.md
 
 
 ## Scoreboard: did the signals beat SPY?
