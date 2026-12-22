@@ -1,4 +1,4 @@
-# Social arb report - 2026-12-21
+# Social arb report - 2026-12-22
 
 No attention spikes today.
 
@@ -6,20 +6,20 @@ No attention spikes today.
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| BROS | 71 days ago | 599 | 341 | 1.76x | -2.5% |
-| HIMS | 71 days ago | 161 | 150 | 1.08x | -16.9% |
-| DECK | 71 days ago | 466 | 503 | 0.93x | -4.1% |
-| DUOL | 71 days ago | 618 | 708 | 0.87x | +18.3% |
-| CELH | 71 days ago | 235 | 290 | 0.81x | +16.5% |
-| SG | 71 days ago | 96 | 121 | 0.79x | +1.3% |
-| ONON | 71 days ago | 586 | 797 | 0.74x | -7.5% |
-| ELF | 71 days ago | 154 | 260 | 0.59x | +2.6% |
-| BE | 71 days ago | 210 | 385 | 0.55x | +26.6% (already moved) |
-| CAVA | 71 days ago | 20 | 40 | 0.5x | +10.2% |
+| BROS | 72 days ago | 385 | 367 | 1.05x | +0.6% |
+| HIMS | 72 days ago | 155 | 151 | 1.03x | -7.5% |
+| DECK | 72 days ago | 479 | 495 | 0.97x | -2.9% |
+| DUOL | 72 days ago | 595 | 708 | 0.84x | +22.3% (already moved) |
+| CELH | 72 days ago | 223 | 287 | 0.78x | +19.7% |
+| SG | 72 days ago | 92 | 119 | 0.78x | +1.0% |
+| ONON | 72 days ago | 566 | 787 | 0.72x | -4.9% |
+| ELF | 72 days ago | 148 | 258 | 0.57x | -2.1% |
+| BE | 72 days ago | 202 | 382 | 0.53x | +47.9% (already moved) |
+| CAVA | 72 days ago | 19 | 37 | 0.51x | +12.6% |
 
-## Latest Grok scout (2026-12-21)
+## Latest Grok scout (2026-12-22)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-21.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-22.md
 
 
 ## Scoreboard: did the signals beat SPY?
