@@ -1,4 +1,4 @@
-# Social arb report - 2026-12-22
+# Social arb report - 2026-12-23
 
 No attention spikes today.
 
@@ -6,20 +6,20 @@ No attention spikes today.
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| BROS | 72 days ago | 385 | 367 | 1.05x | +0.6% |
-| HIMS | 72 days ago | 155 | 151 | 1.03x | -7.5% |
-| DECK | 72 days ago | 479 | 495 | 0.97x | -2.9% |
-| DUOL | 72 days ago | 595 | 708 | 0.84x | +22.3% (already moved) |
-| CELH | 72 days ago | 223 | 287 | 0.78x | +19.7% |
-| SG | 72 days ago | 92 | 119 | 0.78x | +1.0% |
-| ONON | 72 days ago | 566 | 787 | 0.72x | -4.9% |
-| ELF | 72 days ago | 148 | 258 | 0.57x | -2.1% |
-| BE | 72 days ago | 202 | 382 | 0.53x | +47.9% (already moved) |
-| CAVA | 72 days ago | 19 | 37 | 0.51x | +12.6% |
+| HIMS | 73 days ago | 155 | 151 | 1.02x | -12.8% |
+| DECK | 73 days ago | 481 | 492 | 0.98x | -7.7% |
+| BROS | 73 days ago | 355 | 369 | 0.96x | -7.2% |
+| DUOL | 73 days ago | 598 | 706 | 0.85x | +17.4% |
+| ONON | 73 days ago | 618 | 781 | 0.79x | -10.1% |
+| SG | 73 days ago | 90 | 118 | 0.76x | +3.6% |
+| CELH | 73 days ago | 212 | 285 | 0.75x | +22.2% (already moved) |
+| ELF | 73 days ago | 146 | 256 | 0.57x | -10.7% |
+| BE | 73 days ago | 192 | 379 | 0.51x | +23.1% (already moved) |
+| CAVA | 73 days ago | 19 | 36 | 0.51x | +4.0% |
 
-## Latest Grok scout (2026-12-22)
+## Latest Grok scout (2026-12-23)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-22.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-23.md
 
 
 ## Scoreboard: did the signals beat SPY?
@@ -28,7 +28,7 @@ Every attention spike and every Grok pick is logged on the day it appears, then 
 
 | Signal | Days later | Signals checked | Avg stock | Avg SPY | Beat SPY |
 |---|---|---|---|---|---|
-| Attention spike | 20 | 0 | not enough time yet | | |
+| Attention spike | 20 | 1 | -10.7% | +0.9% | 0 of 1 |
 | Attention spike | 60 | 0 | not enough time yet | | |
 | Grok pick | 20 | 1 | -1.7% | -3.3% | 1 of 1 |
 | Grok pick | 60 | 0 | not enough time yet | | |
