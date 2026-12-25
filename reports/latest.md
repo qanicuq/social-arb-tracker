@@ -1,4 +1,4 @@
-# Social arb report - 2026-12-24
+# Social arb report - 2026-12-25
 
 No attention spikes today.
 
@@ -6,20 +6,20 @@ No attention spikes today.
 
 | Ticker | Added | Views/day (7d) | Baseline | Ratio | Stock 30d |
 |---|---|---|---|---|---|
-| HIMS | 74 days ago | 150 | 151 | 0.99x | -9.3% |
-| DECK | 74 days ago | 483 | 491 | 0.98x | -10.6% |
-| BROS | 74 days ago | 337 | 372 | 0.91x | -5.8% |
-| DUOL | 74 days ago | 597 | 698 | 0.86x | +14.9% |
-| ONON | 74 days ago | 636 | 773 | 0.82x | -10.5% |
-| CELH | 74 days ago | 207 | 284 | 0.73x | +23.5% (already moved) |
-| SG | 74 days ago | 85 | 119 | 0.71x | +3.7% |
-| ELF | 74 days ago | 140 | 256 | 0.55x | -10.0% |
-| CAVA | 74 days ago | 19 | 36 | 0.53x | +3.0% |
-| BE | 74 days ago | 186 | 367 | 0.51x | +39.1% (already moved) |
+| DECK | 75 days ago | 493 | 489 | 1.01x | -10.7% |
+| HIMS | 75 days ago | 145 | 151 | 0.96x | -9.5% |
+| BROS | 75 days ago | 334 | 372 | 0.9x | -9.8% |
+| ONON | 75 days ago | 684 | 767 | 0.89x | -9.0% |
+| DUOL | 75 days ago | 604 | 690 | 0.87x | +10.1% |
+| CELH | 75 days ago | 195 | 282 | 0.69x | +18.4% |
+| SG | 75 days ago | 79 | 118 | 0.66x | +6.9% |
+| ELF | 75 days ago | 142 | 255 | 0.56x | -11.7% |
+| CAVA | 75 days ago | 19 | 35 | 0.54x | -2.0% |
+| BE | 75 days ago | 182 | 360 | 0.51x | +38.9% (already moved) |
 
-## Latest Grok scout (2026-12-24)
+## Latest Grok scout (2026-12-25)
 
-Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-24.md
+Grok's trend picks from X, Reddit and the web: grok/scout/2026-12-25.md
 
 
 ## Scoreboard: did the signals beat SPY?
@@ -28,7 +28,7 @@ Every attention spike and every Grok pick is logged on the day it appears, then 
 
 | Signal | Days later | Signals checked | Avg stock | Avg SPY | Beat SPY |
 |---|---|---|---|---|---|
-| Attention spike | 20 | 2 | -10.4% | +1.5% | 0 of 2 |
+| Attention spike | 20 | 3 | -10.8% | +2.1% | 0 of 3 |
 | Attention spike | 60 | 0 | not enough time yet | | |
 | Grok pick | 20 | 1 | -1.7% | -3.3% | 1 of 1 |
 | Grok pick | 60 | 0 | not enough time yet | | |
